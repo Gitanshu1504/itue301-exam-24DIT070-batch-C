@@ -1,0 +1,1 @@
+export default function DoctorPanel(){return <main><h1>Doctor Panel</h1><section className="appointment"><h2>Status updates</h2><p>Placeholder: doctor can advance a patient's visit status through the PATCH /appointments/:id/status API.</p></section></main>;}
